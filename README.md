@@ -1,2 +1,0 @@
-# redrawProm
-redraw by promting
